@@ -1,7 +1,7 @@
 // Credits: JS.ORG
 (function () {
     if (typeof _bsa !== "undefined" && _bsa) {
-        _bsa.init("custom", "CWBIC23E", "placement:is-a.dev", {
+        _bsa.init("custom", "CWBIC23E", "placement:is-a.bot", {
             target: "#badge-js",
             template: `
 <style>
